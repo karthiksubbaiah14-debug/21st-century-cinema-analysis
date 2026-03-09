@@ -199,6 +199,4 @@ README.md
 
 AUTHOR
 KARTHIK SUBBU MANI
-Author
 
-Karthik Subbu Mani
